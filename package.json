@@ -1,0 +1,21 @@
+{
+  "name": "sample-repo",
+  "version": "1.0.0",
+  "description": "A sample repository with basic project structure",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon src/index.js",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "sample",
+    "demo",
+    "repository"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
